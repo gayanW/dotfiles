@@ -1,0 +1,11 @@
+[stylus/default-056a:037a]
+button-action='middle'
+eraser-pressure-curve=[0, 0, 100, 100]
+pressure-curve=[0, 0, 100, 100]
+secondary-button-action='right'
+
+[tablets/056a:037a]
+keep-aspect=true
+left-handed=true
+mapping='absolute'
+output=['', '', '']

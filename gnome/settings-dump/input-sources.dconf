@@ -1,0 +1,6 @@
+[/]
+mru-sources=[('xkb', 'us'), ('xkb', 'jp+OADG109A')]
+per-window=true
+show-all-sources=false
+sources=[('xkb', 'jp+OADG109A'), ('xkb', 'us')]
+xkb-options=@as []

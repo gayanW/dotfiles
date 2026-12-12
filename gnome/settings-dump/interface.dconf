@@ -1,0 +1,9 @@
+[/]
+color-scheme='prefer-dark'
+enable-animations=false
+font-antialiasing='rgba'
+gtk-theme='Yaru-dark'
+icon-theme='Yaru'
+overlay-scrolling=false
+show-battery-percentage=false
+text-scaling-factor=1.25
